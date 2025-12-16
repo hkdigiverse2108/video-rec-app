@@ -1,0 +1,52 @@
+name: video_recovery
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.2
+  path_provider: ^2.1.5
+  video_player: ^2.10.1
+  #  audioplayers: ^6.5.1
+  video_thumbnail: ^0.5.6
+  shared_preferences: ^2.5.4
+  audio_video_progress_bar: ^2.0.3
+  device_info_plus: ^12.3.0
+  syncfusion_flutter_sliders: ^31.2.18
+  flutter_svg: ^2.2.3
+  get: ^4.7.3
+  permission_handler: ^12.0.1
+  url_launcher: ^6.3.2
+  cached_network_image: ^3.4.1
+  rate_my_app: ^2.3.2
+  open_file: ^3.5.10
+  get_storage: ^2.1.1
+  google_mobile_ads: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/gif/
+    - assets/videos/
+    - assets/videos/Success.mp4
+    - assets/videos/Loader.mp4
